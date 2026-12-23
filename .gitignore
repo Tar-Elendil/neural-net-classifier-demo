@@ -1,6 +1,12 @@
 # Ignore dataset files to avoid accidently publishing to Git
 *.csv
 
+# Images, model weights and training output of the YOLO example
+human-presence-detection/yolo/dataset/
+human-presence-detection/yolo/prepared/
+human-presence-detection/yolo/runs/
+human-presence-detection/yolo/*.pt
+
 # Created by https://www.toptal.com/developers/gitignore/api/python,jupyternotebooks
 # Edit at https://www.toptal.com/developers/gitignore?templates=python,jupyternotebooks
 
