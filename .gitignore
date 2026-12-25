@@ -1,5 +1,6 @@
 # Ignore dataset files to avoid accidently publishing to Git
 *.csv
+*.png
 
 # Images, model weights and training output of the YOLO example
 human-presence-detection/yolo/dataset/
